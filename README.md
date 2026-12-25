@@ -22,4 +22,4 @@ Beyond agentic systems, I ship desktop, mobile, and self-hosted tools — includ
 
 ---
 
-**Core stack:** Python · TypeScript · LangGraph · LangChain · FastMCP / MCP · FastAPI · ChromaDB · Ollama · DeepSeek · Gemini · Docker
+**Core stack:** Python · Docker
