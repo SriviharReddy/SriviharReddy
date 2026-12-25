@@ -19,7 +19,3 @@ I'm an **Agentic AI Engineer** designing and shipping production-minded AI syste
 
 ### Other Projects I Build
 Beyond agentic systems, I ship desktop, mobile, and self-hosted tools — including [**orbix-rss**](https://github.com/SriviharReddy/orbix-rss) (Android Material 3 Expressive RSS reader), [**podqueue**](https://github.com/SriviharReddy/podqueue) (YouTube-to-podcast server), [**orbit**](https://github.com/SriviharReddy/orbit) (Chrome extension), [**wearos-manager**](https://github.com/SriviharReddy/wearos-manager) (Tauri desktop app), and [**xs-flow-control**](https://github.com/SriviharReddy/xs-flow-control) (Electron/WebHID companion).
-
----
-
-**Core stack:** Python · Docker
